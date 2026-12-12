@@ -1,0 +1,24 @@
+# SwiftPM & Xcode / IDEs
+.build/
+.swiftpm/
+*.xcodeproj
+*.xcworkspace
+xcuserdata/
+.vscode/
+.idea/
+
+# Python / Parity fixture tooling
+__pycache__/
+*.pyc
+upstream/
+
+# Models, fixtures, and generated audio outputs
+models/
+Tests/Fixtures/
+runs/
+*.flac
+*.wav
+*.m4a
+*.npy
+*.safetensors
+.DS_Store
