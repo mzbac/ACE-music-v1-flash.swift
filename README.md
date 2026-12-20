@@ -106,6 +106,6 @@ python Scripts/dump_parity_fixtures.py --mode full --models ./models --out Tests
 
 ## License & Acknowledgements
 
-- Code in this repository is licensed under the **Apache License 2.0** ([LICENSE](LICENSE)).
+- [MITNC-1.0](LICENSE) applies only to original code and documentation by Anchen Li. The upstream ACE-Music implementation retains its original terms. Model weights and fixtures are excluded. Third-party materials remain subject to their own terms. See [LICENSE-APACHE](LICENSE-APACHE) for the original Apache-2.0 terms and notices.
 - Derived from [**ACE-Music/ACE-Music-V1-Flash**](https://github.com/ACE-Music/ACE-Music-V1-Flash) (Qwen3.5 looped transformer, DSpark speculative drafter, 2B DiT, and convolutional spectral audio decoder).
 - Downloaded model weights are subject to the [ACE Music v1 Flash Community License Agreement](https://huggingface.co/ACE-Music/ACE-Music-V1-Flash/blob/main/LICENSE).
